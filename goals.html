@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIA | Goals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">EIA</a>
+            <div class="navbar-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="passion.html" class="nav-link">Passion</a>
+                <a href="playlist.html" class="nav-link">Playlist</a>
+                <a href="goals.html" class="nav-link">Goals</a>
+            </div>
+
+            <button class="hamburger" onclick="document.getElementById('mob').classList.toggle('open')"
+                aria-label="Toggle menu">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mob" class="mobile-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="passion.html" class="nav-link">Passion</a>
+            <a href="playlist.html" class="nav-link">Playlist</a>
+            <a href="goals.html" class="nav-link">Goals</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-inner hero-center">
+            <span class="badge-pill anim-1">My Aspirations</span>
+            <h1 class="anim-2"
+                style="font-size: clamp(3rem,7vw,5.5rem); font-weight:300; color:var(--ink); margin:1.25rem 0 0.75rem;">
+                Life Goals</h1>
+            <span class="deco-line anim-2" style="margin:0 auto 1.25rem;"></span>
+            <p class="anim-3"
+                style="font-size:1.1rem; font-weight:300; color:var(--muted); max-width:38rem; margin:0 auto;">
+                Balancing travel, career, creativity, and personal growth — one goal at a time.
+            </p>
+        </div>
+    </header>
+
+    <!-- GOALS -->
+    <section class="py-20">
+        <div class="container">
+            <div class="text-center mb-12">
+                <span class="section-label">Long-Term</span>
+                <h2 class="section-title">Big Life Goals</h2>
+                <span class="deco-line" style="margin:0.75rem auto 0;"></span>
+            </div>
+
+            <!-- Row 1 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                <div class="goal-card anim-1">
+                    <span style="font-size:1.8rem; display:block; margin-bottom:0.9rem;">✈️</span>
+                    <span class="section-label">Dream</span>
+                    <h3 style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem;">Travel the World</h3>
+                    <p class="section-body" style="font-size:0.86rem;">Explore local and international destinations to
+                        experience diverse cultures and breathtaking landscapes.</p>
+                    <span class="goal-ghost">01</span>
+                </div>
+                <div class="goal-card anim-2">
+                    <span style="font-size:1.8rem; display:block; margin-bottom:0.9rem;">💼</span>
+                    <span class="section-label">Career</span>
+                    <h3 style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem;">Career Growth</h3>
+                    <p class="section-body" style="font-size:0.86rem;">Strengthen leadership skills, earn
+                        certificates, and contribute to meaningful data-driven projects.</p>
+                    <span class="goal-ghost">02</span>
+                </div>
+                <div class="goal-card anim-3">
+                    <span style="font-size:1.8rem; display:block; margin-bottom:0.9rem;">🎨</span>
+                    <span class="section-label">Creative</span>
+                    <h3 style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem;">Creative Pursuits</h3>
+                    <p class="section-body" style="font-size:0.86rem;">Explore artistic endeavors, write creatively, and
+                        develop new skills in design or music.</p>
+                    <span class="goal-ghost">03</span>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="goal-card anim-3">
+                    <span style="font-size:1.8rem; display:block; margin-bottom:0.9rem;">🌱</span>
+                    <span class="section-label">Growth</span>
+                    <h3 style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem;">Personal Growth</h3>
+                    <p class="section-body" style="font-size:0.86rem;">Develop resilience, emotional intelligence, and a
+                        balanced lifestyle that values both work and rest.</p>
+                    <span class="goal-ghost">04</span>
+                </div>
+                <div class="goal-card anim-4">
+                    <span style="font-size:1.8rem; display:block; margin-bottom:0.9rem;">🤝</span>
+                    <span class="section-label">Community</span>
+                    <h3 style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem;">Community Impact</h3>
+                    <p class="section-body" style="font-size:0.86rem;">Engage in leadership roles and contribute to
+                        initiatives that uplift others around me.</p>
+                    <span class="goal-ghost">05</span>
+                </div>
+                <!-- Featured mantra -->
+                <div class="goal-card featured anim-5">
+                    <span class="section-label">Mantra</span>
+                    <h3 style="font-size:1.6rem; line-height:1.3; margin-bottom:0.75rem;">"Dream big, start small, act
+                        now."</h3>
+                    <p style="font-size:0.84rem; color:rgba(255,255,255,0.8); font-weight:300; line-height:1.7;">Every
+                        great journey begins with a single intentional step forward.</p>
+                    <span class="goal-ghost" style="font-size:3rem; color:rgba(255,255,255,0.12);">✦</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Short-Term Goals -->
+    <section class="warm-strip">
+        <div class="container py-4">
+            <div class="text-center mb-10">
+                <span class="section-label">Right Now</span>
+                <h2 class="section-title">Short-Term Goals</h2>
+                <span class="deco-line" style="margin:0.75rem auto 0;"></span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5">
+                <div class="card card-body anim-1">
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.5rem;">
+                        Academic</p>
+                    <p style="font-size:0.85rem; font-weight:300; color:var(--muted); line-height:1.65;">Survive this
+                        semester and improve my GWA in major subjects.</p>
+                </div>
+                <div class="card card-body anim-2">
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.5rem;">
+                        Technical</p>
+                    <p style="font-size:0.85rem; font-weight:300; color:var(--muted); line-height:1.65;">Complete an
+                        online course in data visualization or Python for data science.</p>
+                </div>
+                <div class="card card-body anim-3">
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.5rem;">
+                        Health</p>
+                    <p style="font-size:0.85rem; font-weight:300; color:var(--muted); line-height:1.65;">Run
+                        consistently at least 3 times a week and maintain a balanced routine.</p>
+                </div>
+                <div class="card card-body anim-4">
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.5rem;">
+                        Personal</p>
+                    <p style="font-size:0.85rem; font-weight:300; color:var(--muted); line-height:1.65;">Practice
+                        keyboard more regularly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BACK TO HOME PAGE -->
+    <section class="py-20 text-center">
+        <div class="container" style="max-width:42rem;">
+            <a href="index.html" class="btn-primary">Back to Home</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eia &nbsp;·&nbsp; All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

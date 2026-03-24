@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIA | Passion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">EIA</a>
+            <div class="navbar-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="passion.html" class="nav-link">Passion</a>
+                <a href="playlist.html" class="nav-link">Playlist</a>
+                <a href="goals.html" class="nav-link">Goals</a>
+            </div>
+
+            <button class="hamburger" onclick="document.getElementById('mob').classList.toggle('open')"
+                aria-label="Toggle menu">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mob" class="mobile-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="passion.html" class="nav-link">Passion</a>
+            <a href="playlist.html" class="nav-link">Playlist</a>
+            <a href="goals.html" class="nav-link">Goals</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-inner hero-center">
+            <span class="badge-pill anim-1">My Passions</span>
+            <h1 class="anim-2"
+                style="font-size: clamp(3rem,7vw,5.5rem); font-weight:300; color:var(--ink); margin:1.25rem 0 0.75rem;">
+                What Drives Me</h1>
+            <span class="deco-line anim-2" style="margin:0 auto 1.25rem;"></span>
+            <p class="anim-3"
+                style="font-size:1.1rem; font-weight:300; color:var(--muted); max-width:38rem; margin:0 auto;">
+                Here are the things I enjoy doing, what inspires me to keep learning, and the interests that motivate me
+                to grow.
+            </p>
+        </div>
+    </header>
+
+    <!-- CARDS -->
+    <section class="py-20">
+        <div class="container" style="max-width:58rem;">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+
+                <div class="passion-card anim-1">
+                    <div class="img-wrap">
+                        <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/What_is_Data_Analysis.jpg"
+                            alt="Data Analysis">
+                    </div>
+                    <div class="card-body">
+                        <span class="section-label">01 · Analytics</span>
+                        <h3 style="font-size:1.5rem; color:var(--ink); margin-bottom:0.6rem;">Data Analysis</h3>
+                        <p class="section-body" style="font-size:0.86rem;">I'm passionate about data analysis because I
+                            enjoy working with data to find patterns, insights, and meaningful information.</p>
+                    </div>
+                </div>
+
+                <div class="passion-card anim-2">
+                    <div class="img-wrap">
+                        <img src="https://www.nolanpianoservices.com/wp-content/uploads/2016/08/piano-anderson-sc.jpg"
+                            alt="Keyboard">
+                    </div>
+                    <div class="card-body">
+                        <span class="section-label">02 · Music</span>
+                        <h3 style="font-size:1.5rem; color:var(--ink); margin-bottom:0.6rem;">Playing Keyboard</h3>
+                        <p class="section-body" style="font-size:0.86rem;">Playing the keyboard is my way of connecting
+                            with God. There's nothing like the feeling of leading worship and giving glory back to Him
+                            through music.</p>
+                    </div>
+                </div>
+
+                <div class="passion-card anim-3">
+                    <div class="img-wrap">
+                        <img src="https://www.psypost.org/wp-content/uploads/2023/12/asian-girl-playing-mobile-phone-game.jpg"
+                            alt="Mobile Games">
+                    </div>
+                    <div class="card-body">
+                        <span class="section-label">03 · Gaming</span>
+                        <h3 style="font-size:1.5rem; color:var(--ink); margin-bottom:0.6rem;">Mobile Gaming</h3>
+                        <p class="section-body" style="font-size:0.86rem;">Games are my go-to for unwinding. Beyond the
+                            fun, I've realized they sharpen my strategy, quick thinking, and teamwork in ways that carry
+                            over into real life.</p>
+                    </div>
+                </div>
+
+                <div class="passion-card anim-4">
+                    <div class="img-wrap">
+                        <img src="https://www.nerdfitness.com/wp-content/uploads/2019/03/running-sunset.jpg"
+                            alt="Running">
+                    </div>
+                    <div class="card-body">
+                        <span class="section-label">04 · Fitness</span>
+                        <h3 style="font-size:1.5rem; color:var(--ink); margin-bottom:0.6rem;">Running</h3>
+                        <p class="section-body" style="font-size:0.86rem;">A morning run clears my head better than
+                            anything else. It keeps me grounded, energized, and ready to tackle whatever the day brings.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eia &nbsp;·&nbsp; All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

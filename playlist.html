@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIA | Playlist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">EIA</a>
+            <div class="navbar-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="passion.html" class="nav-link">Passion</a>
+                <a href="playlist.html" class="nav-link">Playlist</a>
+                <a href="goals.html" class="nav-link">Goals</a>
+            </div>
+
+            <button class="hamburger" onclick="document.getElementById('mob').classList.toggle('open')"
+                aria-label="Toggle menu">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mob" class="mobile-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="passion.html" class="nav-link">Passion</a>
+            <a href="playlist.html" class="nav-link">Playlist</a>
+            <a href="goals.html" class="nav-link">Goals</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-inner hero-center">
+            <span class="badge-pill anim-1">My Playlist</span>
+            <h1 class="anim-2"
+                style="font-size: clamp(3rem,7vw,5.5rem); font-weight:300; color:var(--ink); margin:1.25rem 0 0.75rem;">
+                What I Listen To</h1>
+            <span class="deco-line anim-2" style="margin:0 auto 1.25rem;"></span>
+            <p class="anim-3"
+                style="font-size:1.1rem; font-weight:300; color:var(--muted); max-width:36rem; margin:0 auto;">
+                Music is how I feel things deeply. Here are the songs I keep coming back to — each one means something
+                to me.
+            </p>
+        </div>
+    </header>
+
+    <!-- STRIP -->
+    <section class="warm-strip">
+        <div class="container py-2">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div>
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.4rem;">
+                        Favorite Genre</p>
+                    <p
+                        style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:300; color:var(--ink);">
+                        OPM & Indie Pop</p>
+                </div>
+                <div style="border-left:1px solid var(--warm-dark); border-right:1px solid var(--warm-dark);">
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.4rem;">
+                        Current Mood</p>
+                    <p
+                        style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:300; color:var(--ink);">
+                        Bittersweet & Hopeful</p>
+                </div>
+                <div>
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:0.4rem;">
+                        Songs Right Now</p>
+                    <p
+                        style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:300; color:var(--ink);">
+                        6 on Rotation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="py-20">
+        <div class="container-sm">
+            <div class="flex flex-col gap-5">
+
+                <div class="song-row anim-1">
+                    <div class="thumb">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgCnrweXU459bEfIVxl5mY9gqoZ3wcXvr8A&s"
+                            alt="Wala nang Iba">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            01</p>
+                        <p class="song-title">Wala nang Iba — December Avenue ft. Belle Mariano</p>
+                        <p class="song-desc">A heartfelt song about navigating relationship doubts, emphasizing
+                            communication over separation.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/6wJWjSeyr2usaQBTcvRR0R?si=7df7e0fee8ba440b" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="song-row anim-2">
+                    <div class="thumb">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQz8bD2vD-i7Db5qCOGtc3E8zt9GfNMtrdpw&s"
+                            alt="hope ur ok">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            02</p>
+                        <p class="song-title">hope ur ok — Olivia Rodrigo</p>
+                        <p class="song-desc">An emotional ballad exploring vulnerability, healing, and moving forward
+                            after a difficult relationship.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/1zejeOnykpCoyVSit6Bwp3?si=3815ebac4e584d50" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="song-row anim-3">
+                    <div class="thumb">
+                        <img src="https://lastfm.freetls.fastly.net/i/u/300x300/d013c5c32f692b6810e07d27b85cdc2c.jpg"
+                            alt="Ikot">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            03</p>
+                        <p class="song-title">Ikot — Over October</p>
+                        <p class="song-desc">A song about the emotional confusion of catching feelings for a close
+                            friend and fearing the risk of confessing.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/3NdTDKNZ2mptfT5r3m56g0?si=0beb235e48fe432a" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="song-row anim-3">
+                    <div class="thumb">
+                        <img src="https://images.genius.com/44d7f7bb69429d147c578df3f978a7d6.1000x1000x1.jpg"
+                            alt="Sasabihin Ko Na">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            04</p>
+                        <p class="song-title">Sasabihin Ko Na — Wilbert Ross</p>
+                        <p class="song-desc">A heartfelt song about expressing feelings that have been kept hidden for a
+                            long time.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/5nc3jjKBCOH4xw9r5M1etw?si=1b551e4afbf247df" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="song-row anim-4">
+                    <div class="thumb">
+                        <img src="https://images.genius.com/fa0ee825eae91bf2afee0da2fc06846c.1000x1000x1.png"
+                            alt="Ngiti">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            05</p>
+                        <p class="song-title">Ngiti — The Juans</p>
+                        <p class="song-desc">A heartfelt song that encourages listeners to smile through life's
+                            challenges, celebrating small moments of joy.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/0OzQ6q4AErZG5kJGA3wbcN?si=635eb13d15b94bac" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="song-row anim-4">
+                    <div class="thumb">
+                        <img src="https://images.genius.com/e73fb3cbec6d3f223ab3b20c2f4eec85.640x640x1.jpg"
+                            alt="Pasalubong">
+                    </div>
+                    <div class="song-info">
+                        <p
+                            style="font-size:0.65rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--terra); font-weight:600; margin-bottom:4px;">
+                            06</p>
+                        <p class="song-title">Pasalubong — Ben &amp; Ben ft. Moira</p>
+                        <p class="song-desc">The song explores the theme of unrequited love and longing for
+                            reciprocation.</p>
+                    </div>
+                    <a href="https://open.spotify.com/track/2JEPz4bH3WNCvjz9rmZrpZ?si=c0f3f2a20dce41a6" target="_blank"
+                        class="play-btn" title="Listen on Spotify">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eia &nbsp;·&nbsp; All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

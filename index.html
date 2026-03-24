@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIA | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">EIA</a>
+            <div class="navbar-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="passion.html" class="nav-link">Passion</a>
+                <a href="playlist.html" class="nav-link">Playlist</a>
+                <a href="goals.html" class="nav-link">Goals</a>
+            </div>
+
+            <button class="hamburger" onclick="document.getElementById('mob').classList.toggle('open')"
+                aria-label="Toggle menu">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mob" class="mobile-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="passion.html" class="nav-link">Passion</a>
+            <a href="playlist.html" class="nav-link">Playlist</a>
+            <a href="goals.html" class="nav-link">Goals</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" style="min-height: 100vh; display: flex; align-items: center;">
+        <div class="hero-inner w-full">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-16 py-16">
+                <div class="flex-1 text-center lg:text-center">
+                    <span class="badge-pill anim-1">Hello, I'm</span>
+                    <h1 class="anim-2"
+                        style="font-family:'Cormorant Garamond',serif; font-size: clamp(4.5rem,11vw,8.5rem); font-weight:300; color:var(--ink); margin:1.25rem 0 0.5rem; line-height:0.95;">
+                        Eia</h1>
+                    <span class="deco-line anim-2" style="margin:1rem auto 1.25rem;"></span>
+                    <p class="anim-3"
+                        style="font-size:1.1rem; font-weight:300; color:var(--muted); max-width:26rem; line-height:1.85; margin:0 auto 2rem;">
+                        A 3rd year CS student, student-leader, fangirl, and music lover — figuring out
+                        life one day at a time.</p>
+                    <div class="flex flex-wrap gap-3 justify-center lg:justify-center anim-3">
+                        <a href="index.html" class="btn-primary">Explore More →</a>
+                        <a href="goals.html" class="btn-outline">My Goals</a>
+                    </div>
+                </div>
+                <div class="anim-scale flex-shrink-0">
+                    <div class="profile-ring">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3DWL6v6KtbLhGnlmDBrhCNmJAXSYnOfdeZQ&s"
+                            alt="Eia">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STATS STRIP -->
+    <section class="warm-strip anim-fade">
+        <div class="container">
+            <div class="stat-grid">
+                <div class="stat-item">
+                    <div class="stat-num">3rd</div>
+                    <div class="stat-label">Year CS Student</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">Infinity</div>
+                    <div class="stat-label">Songs on Repeat</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">✦</div>
+                    <div class="stat-label">Future Data Analyst</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREVIEW CARDS -->
+    <section class="py-20">
+        <div class="container">
+            <div class="text-center mb-12">
+                <span class="section-label">Explore</span>
+                <h2 class="section-title">Get to Know Me</h2>
+                <span class="deco-line" style="margin: 0.75rem auto 0;"></span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="index.html" class="card card-body text-center" style="text-decoration: none; display: block;">
+                    <div style="font-size: 2rem; margin-bottom: 0.9rem;">🏠</div>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem; color: var(--ink);">Home</h3>
+                    <p style="font-size: 0.82rem; color: var(--muted); font-weight: 300; line-height: 1.6;">Who I am and
+                        what I do every day.</p>
+                </a>
+                <a href="passion.html" class="card card-body text-center"
+                    style="text-decoration: none; display: block;">
+                    <div style="font-size: 2rem; margin-bottom: 0.9rem;">🔥</div>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem; color: var(--ink);">Passion</h3>
+                    <p style="font-size: 0.82rem; color: var(--muted); font-weight: 300; line-height: 1.6;">The things
+                        that drive and inspire me.</p>
+                </a>
+                <a href="playlist.html" class="card card-body text-center"
+                    style="text-decoration: none; display: block;">
+                    <div style="font-size: 2rem; margin-bottom: 0.9rem;">🎵</div>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem; color: var(--ink);">Playlist</h3>
+                    <p style="font-size: 0.82rem; color: var(--muted); font-weight: 300; line-height: 1.6;">Songs
+                        currently living in my head.</p>
+                </a>
+                <a href="goals.html" class="card card-body text-center" style="text-decoration: none; display: block;">
+                    <div style="font-size: 2rem; margin-bottom: 0.9rem;">🌟</div>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem; color: var(--ink);">Goals</h3>
+                    <p style="font-size: 0.82rem; color: var(--muted); font-weight: 300; line-height: 1.6;">Where I see
+                        myself heading in life.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-inner hero-center">
+            <span class="badge-pill anim-1">This is Me</span>
+            <h1 class="anim-2"
+                style="font-size: clamp(3rem,7vw,5.5rem); font-weight:300; color:var(--ink); margin:1.25rem 0 0.75rem;">
+                Things that I Do</h1>
+            <span class="deco-line anim-2" style="margin:0 auto 1.25rem;"></span>
+            <p class="anim-3"
+                style="font-size:1.1rem; font-weight:300; color:var(--muted); max-width:38rem; margin:0 auto;">
+                I like balancing my time between studying, relaxing with games, movies or series, and discovering new
+                ideas that challenge me to grow.
+            </p>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="py-20">
+        <div class="container">
+            <div class="flex flex-col lg:flex-row gap-16 items-start">
+
+                <!-- BIO -->
+                <div class="lg:w-5/12 anim-2">
+                    <span class="section-label">About Me</span>
+                    <h2 class="section-title">A student with a curious mind</h2>
+                    <span class="deco-line" style="margin-bottom:1.5rem;"></span>
+                    <p class="section-body mb-6">
+                        I'm a goal-driven Computer Science student who enjoys exploring new experiences. I want to be a
+                        Data Analyst in the future and use data to help people make better decisions.
+                    </p>
+                    <div class="quote-block">
+                        <p>"Keep going, keep learning. Take that leap of faith."</p>
+                    </div>
+                </div>
+
+                <!-- CARDS -->
+                <div class="lg:w-7/12">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="card card-numbered anim-3">
+                            <div class="card-body">
+                                <span class="card-ghost-num">01</span>
+                                <span class="section-label" style="position:relative; z-index:1;">What I Do</span>
+                                <h3
+                                    style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem; position:relative; z-index:1;">
+                                    Daily Life</h3>
+                                <p class="section-body" style="font-size:0.86rem; position:relative; z-index:1;">Study,
+                                    sleep, play games, and watch movies &amp; series.</p>
+                            </div>
+                        </div>
+                        <div class="card card-numbered anim-4">
+                            <div class="card-body">
+                                <span class="card-ghost-num">02</span>
+                                <span class="section-label" style="position:relative; z-index:1;">What I Value</span>
+                                <h3
+                                    style="font-size:1.4rem; color:var(--ink); margin-bottom:0.6rem; position:relative; z-index:1;">
+                                    Core Values</h3>
+                                <p class="section-body" style="font-size:0.86rem; position:relative; z-index:1;">
+                                    Curiosity, creativity, growth — and showing up every day even when it's hard.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="warm-strip">
+        <div class="container py-4">
+            <div class="text-center mb-10">
+                <span class="section-label">Skills & Tools</span>
+                <h2 class="section-title">Things I Work With</h2>
+                <span class="deco-line" style="margin:0.75rem auto 0;"></span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:600; color:var(--terra); margin-bottom:0.75rem;">
+                        Programming</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="chip chip-terra">Python</span>
+                        <span class="chip chip-terra">Java</span>
+                        <span class="chip chip-terra">SQL</span>
+                        <span class="chip chip-terra">HTML / CSS</span>
+                        <span class="chip chip-terra">JavaScript</span>
+                    </div>
+                </div>
+                <div>
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:600; color:var(--terra); margin-bottom:0.75rem;">
+                        Tools</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="chip">VS Code</span>
+                        <span class="chip">GitHub</span>
+                        <span class="chip">Excel</span>
+                        <span class="chip">Canva</span>
+                        <span class="chip">Figma</span>
+                    </div>
+                </div>
+                <div>
+                    <p
+                        style="font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:600; color:var(--terra); margin-bottom:0.75rem;">
+                        Soft Skills</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="chip">Leadership</span>
+                        <span class="chip">Teamwork</span>
+                        <span class="chip">Communication</span>
+                        <span class="chip">Problem-Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE  -->
+    <section class="py-20">
+        <div class="container">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/3">
+                    <span class="section-label">My Journey</span>
+                    <h2 class="section-title">Milestones So Far</h2>
+                    <span class="deco-line" style="margin-bottom:1rem;"></span>
+                    <p class="section-body" style="font-size:0.9rem;">Every experience, big or small, has shaped who I
+                        am today.</p>
+                </div>
+                <div class="lg:w-2/3">
+                    <div class="timeline">
+                        <div class="timeline-item anim-2">
+                            <div class="timeline-dot"></div>
+                            <p class="timeline-year">2023</p>
+                            <p class="timeline-title">Enrolled in BS Computer Science</p>
+                            <p class="timeline-desc">Began my journey in Computer Science.</p>
+                        </div>
+                        <div class="timeline-item anim-3">
+                            <div class="timeline-dot"></div>
+                            <p class="timeline-year">2023</p>
+                            <p class="timeline-title">Took on a Student Leadership Role</p>
+                            <p class="timeline-desc">Joined an organization and became a 1st year representative that
+                                developed my communication,
+                                and leadership skills.</p>
+                        </div>
+                        <div class="timeline-item anim-4">
+                            <div class="timeline-dot"></div>
+                            <p class="timeline-year">2024</p>
+                            <p class="timeline-title">Discovered a Passion for Data Analysis</p>
+                            <p class="timeline-desc">Found that I enjoyed working with data.</p>
+                        </div>
+                        <div class="timeline-item anim-5">
+                            <div class="timeline-dot"></div>
+                            <p class="timeline-year">2025 – Present</p>
+                            <p class="timeline-title">Building & Growing</p>
+                            <p class="timeline-desc">Deepening technical skills and exploring new projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Facts Strip -->
+    <div class="warm-strip-sm">
+        <p class="warm-strip-text">✦ &nbsp; CS Student &nbsp;·&nbsp; Music Lover &nbsp;·&nbsp; Mobile Gamer
+            &nbsp;·&nbsp; Future Data Analyst &nbsp;·&nbsp; Keyboardist&nbsp; ✦</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Eia &nbsp;·&nbsp; All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
